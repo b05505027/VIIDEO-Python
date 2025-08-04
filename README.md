@@ -1,3 +1,6 @@
+The Video Intrinsic Integrity and Distortion Evaluation Oracle (VIIDEO) is a knowledge-based blind video quality assessment (BVQA) model designed to evaluate the perceptual quality of videos without requiring any reference videos, anticipated distortion types, or training on human opinion scores.
+
+This repository is an unofficial Python/PyTorch implementation of the algorithm.
 ## Installation
 
 To set up the environment and install dependencies, run the following commands:
